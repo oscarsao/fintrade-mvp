@@ -1,0 +1,156 @@
+{
+  "holdings": [
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets",
+      "type": "stock",
+      "sector": "FinTech",
+      "price": 42.15,
+      "change": 3.2,
+      "volume": "12.5M",
+      "fundamentals": { "pe": 65.2, "pb": 8.1, "fcf": "0.2B", "debtEquity": 1.8, "roe": 12.5, "dividendYield": 0 },
+      "technical": { "rsi": 62, "macd": "bullish", "trend3m": "up", "trend6m": "up", "sma50": 38.2, "sma200": 28.5 },
+      "growth": { "revenueGrowth": 58, "earningsGrowth": 120, "tam": "$15B", "moat": 3 },
+      "agents": {
+        "fundamental": { "rating": "HOLD", "reason": "Overvalued on P/E but strong revenue momentum. Wait for pullback." },
+        "momentum": { "rating": "BUY", "reason": "Strong uptrend. RSI healthy at 62. MACD bullish crossover confirmed." },
+        "growth": { "rating": "BUY", "reason": "58% revenue growth. Crypto + options driving retail engagement." }
+      },
+      "news": ["Robinhood launches index options trading", "Q4 revenue beats estimates by 15%", "Crypto trading volume surges 200% YoY"],
+      "historicalReturns": [12, 18, 25, 15, 45, 85, 120, 95, 135, 160, 175, 185]
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "type": "stock",
+      "sector": "Semiconductors",
+      "price": 23.45,
+      "change": -1.8,
+      "volume": "45.2M",
+      "fundamentals": { "pe": 11.2, "pb": 0.8, "fcf": "8.2B", "debtEquity": 0.5, "roe": 7.2, "dividendYield": 1.5 },
+      "technical": { "rsi": 35, "macd": "bearish", "trend3m": "down", "trend6m": "down", "sma50": 25.8, "sma200": 30.1 },
+      "growth": { "revenueGrowth": -8, "earningsGrowth": -25, "tam": "$580B", "moat": 4 },
+      "agents": {
+        "fundamental": { "rating": "BUY", "reason": "P/E 11.2, P/B 0.8 — deep value. $8.2B FCF provides safety. CHIPS Act subsidies incoming." },
+        "momentum": { "rating": "SELL", "reason": "RSI 35, below SMA50 and SMA200. Persistent downtrend. Wait for reversal signal." },
+        "growth": { "rating": "HOLD", "reason": "Revenue declining -8% YoY. Foundry play is 3-5 year bet. Massive TAM but losing share." }
+      },
+      "news": ["Intel cuts capex 2025 by 15%", "CHIPS Act funding: $8.5B approved", "New CEO strategy shift announced"],
+      "historicalReturns": [5, -2, -8, -15, -22, -30, -38, -42, -40, -38, -42, -35]
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "type": "stock",
+      "sector": "Semiconductors",
+      "price": 118.3,
+      "change": 2.1,
+      "volume": "38.7M",
+      "fundamentals": { "pe": 42.5, "pb": 3.8, "fcf": "5.1B", "debtEquity": 0.04, "roe": 9.8, "dividendYield": 0 },
+      "technical": { "rsi": 55, "macd": "neutral", "trend3m": "flat", "trend6m": "up", "sma50": 115.2, "sma200": 108.4 },
+      "growth": { "revenueGrowth": 18, "earningsGrowth": 35, "tam": "$300B", "moat": 4 },
+      "agents": {
+        "fundamental": { "rating": "HOLD", "reason": "Fair valued at P/E 42. Strong FCF, near-zero debt. Premium justified by AI chip demand." },
+        "momentum": { "rating": "HOLD", "reason": "Consolidating above SMA200. MACD neutral. Wait for breakout above $125 for confirmation." },
+        "growth": { "rating": "BUY", "reason": "+18% revenue, +35% earnings. MI300X AI accelerator gaining enterprise traction." }
+      },
+      "news": ["AMD MI300X wins major cloud contracts", "Data center revenue up 65% YoY", "Competition with NVIDIA intensifies in AI"],
+      "historicalReturns": [30, 55, 80, 120, 150, 180, 220, 250, 280, 300, 310, 320]
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "type": "stock",
+      "sector": "Semiconductors",
+      "price": 148.6,
+      "change": 1.5,
+      "volume": "8.2M",
+      "fundamentals": { "pe": 95.3, "pb": 22.1, "fcf": "1.2B", "debtEquity": 0.1, "roe": 23.5, "dividendYield": 0 },
+      "technical": { "rsi": 58, "macd": "bullish", "trend3m": "up", "trend6m": "up", "sma50": 140.1, "sma200": 120.5 },
+      "growth": { "revenueGrowth": 25, "earningsGrowth": 45, "tam": "$200B", "moat": 5 },
+      "agents": {
+        "fundamental": { "rating": "SELL", "reason": "P/E 95 is extreme. Great business but priced for perfection. Any miss tanks it." },
+        "momentum": { "rating": "BUY", "reason": "Strong uptrend. Above both SMAs. Bullish MACD. Ride with stop-loss at $135." },
+        "growth": { "rating": "STRONG BUY", "reason": "Monopoly in mobile chip design. AI edge computing = massive TAM expansion." }
+      },
+      "news": ["Arm expands AI chip licensing deals", "Automotive chip partnerships accelerating", "Revenue guidance raised for FY2026"],
+      "historicalReturns": [0, 10, 25, 35, 42, 50, 58, 65, 72, 78, 82, 85]
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "type": "stock",
+      "sector": "Healthcare",
+      "price": 156.8,
+      "change": -0.3,
+      "volume": "6.8M",
+      "fundamentals": { "pe": 14.8, "pb": 5.2, "fcf": "18.5B", "debtEquity": 0.4, "roe": 36.2, "dividendYield": 3.1 },
+      "technical": { "rsi": 48, "macd": "neutral", "trend3m": "flat", "trend6m": "flat", "sma50": 155.3, "sma200": 152.8 },
+      "growth": { "revenueGrowth": 4, "earningsGrowth": 8, "tam": "$500B", "moat": 5 },
+      "agents": {
+        "fundamental": { "rating": "BUY", "reason": "P/E 14.8 attractive. 3.1% yield. $18.5B FCF fortress. 62 years of dividend increases." },
+        "momentum": { "rating": "HOLD", "reason": "Range-bound. Low volatility play. Not a momentum stock — use as portfolio anchor." },
+        "growth": { "rating": "HOLD", "reason": "Steady 4% growth. Not exciting but reliable. Post-Kenvue spinoff focused on pharma." }
+      },
+      "news": ["JNJ raises dividend for 62nd consecutive year", "New cancer drug shows promising Phase 3 results", "Talc litigation settlement progressing"],
+      "historicalReturns": [2, 4, 5, 8, 10, 12, 14, 13, 15, 14, 16, 15]
+    },
+    {
+      "ticker": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "sector": "Cryptocurrency",
+      "price": 87250,
+      "change": 4.5,
+      "volume": "$42B",
+      "fundamentals": { "pe": null, "pb": null, "fcf": null, "debtEquity": null, "roe": null, "dividendYield": 0 },
+      "technical": { "rsi": 68, "macd": "bullish", "trend3m": "up", "trend6m": "up", "sma50": 82000, "sma200": 65000 },
+      "growth": { "revenueGrowth": null, "earningsGrowth": null, "tam": "$2T+", "moat": 5 },
+      "agents": {
+        "fundamental": { "rating": "N/A", "reason": "No traditional fundamentals. Value based on network effect, scarcity (21M cap), and institutional adoption." },
+        "momentum": { "rating": "BUY", "reason": "Above both SMAs. RSI 68 approaching overbought but still room. Halving cycle bullish phase." },
+        "growth": { "rating": "BUY", "reason": "ETF inflows massive. Institutional adoption accelerating. Digital gold narrative strengthening." }
+      },
+      "news": ["Bitcoin ETF inflows hit $2B weekly record", "Trump administration crypto-friendly policies", "Major banks launching BTC custody services"],
+      "historicalReturns": [50, 80, 120, 180, 250, 350, 480, 550, 650, 750, 850, 950]
+    },
+    {
+      "ticker": "XRP",
+      "name": "Ripple (XRP)",
+      "type": "crypto",
+      "sector": "Cryptocurrency",
+      "price": 2.35,
+      "change": 6.8,
+      "volume": "$8.5B",
+      "fundamentals": { "pe": null, "pb": null, "fcf": null, "debtEquity": null, "roe": null, "dividendYield": 0 },
+      "technical": { "rsi": 72, "macd": "bullish", "trend3m": "up", "trend6m": "up", "sma50": 1.95, "sma200": 1.2 },
+      "growth": { "revenueGrowth": null, "earningsGrowth": null, "tam": "$150B", "moat": 3 },
+      "agents": {
+        "fundamental": { "rating": "N/A", "reason": "Utility token for cross-border payments. Value tied to Ripple network adoption." },
+        "momentum": { "rating": "BUY", "reason": "RSI 72 overbought but strong uptrend. SEC resolution catalyst. Partial profits above $2.50." },
+        "growth": { "rating": "BUY", "reason": "SEC clarity. Banking partnerships expanding. ODL volume growing. Stablecoin launch potential." }
+      },
+      "news": ["SEC case settlement expected Q2 2026", "Ripple partners with 3 major Asian banks", "XRP stablecoin RLUSD gaining traction"],
+      "historicalReturns": [20, 40, 60, 80, 120, 150, 180, 220, 250, 290, 320, 350]
+    },
+    {
+      "ticker": "QUBT",
+      "name": "Quantum Computing Inc",
+      "type": "stock",
+      "sector": "Quantum Computing",
+      "price": 8.45,
+      "change": 5.2,
+      "volume": "15.3M",
+      "fundamentals": { "pe": null, "pb": 12.5, "fcf": "-45M", "debtEquity": 0.2, "roe": -85, "dividendYield": 0 },
+      "technical": { "rsi": 65, "macd": "bullish", "trend3m": "up", "trend6m": "volatile", "sma50": 7.2, "sma200": 5.8 },
+      "growth": { "revenueGrowth": 120, "earningsGrowth": null, "tam": "$65B", "moat": 2 },
+      "agents": {
+        "fundamental": { "rating": "SELL", "reason": "Pre-revenue with -$45M FCF. Speculative. Only for high-risk allocation (<2% portfolio)." },
+        "momentum": { "rating": "BUY", "reason": "Above both SMAs. Quantum hype cycle in full force. Tight stop-loss at $6.50." },
+        "growth": { "rating": "SPECULATIVE BUY", "reason": "Quantum computing TAM $65B by 2030. Early mover but revenue near zero. Moonshot bet." }
+      },
+      "news": ["QUBT signs first enterprise quantum contract", "Google quantum supremacy claims boost sector", "Government quantum funding bill passes"],
+      "historicalReturns": [15, 30, 50, 80, 120, 100, 150, 200, 180, 220, 260, 280]
+    }
+  ]
+}
